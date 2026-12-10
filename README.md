@@ -10,8 +10,8 @@
 
 | Apellidos y nombres | Usuario de GitHub |
 |---|---|
-| Erick Johan Moreira Loor | [Tu usuario de GitHub] |
-| [Nombres completos de Sornoza] | [Usuario de GitHub de Sornoza] |
+| Erick Johan Moreira Loor | emoreira1927-hue |
+| Jimmy Jareth Sornoza Mejia | [] |
 
 ## Descripción de los proyectos
 
